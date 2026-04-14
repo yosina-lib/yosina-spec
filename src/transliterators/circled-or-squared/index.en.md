@@ -445,7 +445,6 @@ The "?" in the template is replaced with the actual character content. For examp
 | U+1F1FE | REGIONAL INDICATOR SYMBOL LETTER Y | ![size=24](/assets/img/genglyphsvg/u1f1fe.svg) | square | Y | false |
 | U+1F1FF | REGIONAL INDICATOR SYMBOL LETTER Z | ![size=24](/assets/img/genglyphsvg/u1f1ff.svg) | square | Z | false |
 | U+1F6BE | WATER CLOSET | ![size=24](/assets/img/genglyphsvg/u1f6be.svg) | square | WC | true |
-| U+1F200 | SQUARE HIRAGANA HOKA | ![size=24](/assets/img/genglyphsvg/u1f200.svg) | square | ほか | false |
 | U+1F201 | SQUARED KATAKANA KOKO | ![size=24](/assets/img/genglyphsvg/u1f201.svg) | square | ココ | true |
 | U+1F202 | SQUARED KATAKANA SA | ![size=24](/assets/img/genglyphsvg/u1f202.svg) | square | サ | false |
 | U+1F210 | SQUARED CJK UNIFIED IDEOGRAPH-624B | ![size=24](/assets/img/genglyphsvg/u1f210.svg) | square | 手 | false |
