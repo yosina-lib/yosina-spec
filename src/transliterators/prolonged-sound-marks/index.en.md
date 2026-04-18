@@ -20,6 +20,7 @@ The transliterator processes various hyphen and dash characters (U+002D, U+2010,
    - After vowel-ended kana → appropriate prolonged sound mark
    - After sokuon/hatsuon → conditional conversion based on options
    - Between alphanumerics → conditional hyphen replacement
+   - Between non-kana characters → conditional hyphen replacement
 4. **Script Consistency**: Halfwidth characters use halfwidth prolonged marks, fullwidth characters use fullwidth prolonged marks
 
 ## Character Classification
@@ -68,6 +69,18 @@ The transliterator classifies characters into the following types:
 | `１ー２ー３` | `１ー２ー３` | `１－２－３` | After fullwidth digits, replace with U+FF0D |
 | `a1-b2-` | `a1-b2-` | `a1-b2-` | After halfwidth alphanumeric, replace with U+002D |
 
+**Non-Kana Context Processing:**
+| Input | Default | With `replaceProlongedMarksBetweenNonKanas` | Logics Explained |
+| --- | --- | --- | --- |
+| `漢ー字` | `漢ー字` | `漢－字` | Both sides are non-kana fullwidth → U+FF0D |
+| `1ー2` | `1ー2` | `1-2` | Both sides are non-kana halfwidth → U+002D |
+| `１ー２` | `１ー２` | `１－２` | Both sides are non-kana fullwidth → U+FF0D |
+| `カー漢` | `カー漢` | `カー漢` | Preceding is kana → not replaced |
+| `漢ーカ` | `漢ーカ` | `漢ーカ` | Following is kana → not replaced |
+| `漢ーーー字` | `漢ーーー字` | `漢－－－字` | Consecutive PSMs between non-kana → all replaced |
+| `漢ーーーカ` | `漢ーーーカ` | `漢ーーーカ` | Following is kana → preserved |
+| `漢ー` | `漢ー` | `漢－` | Trailing after fullwidth non-kana → U+FF0D |
+
 #### Complex Combination Examples
 
 | Input | Output | Logics Explained |
@@ -101,6 +114,21 @@ When enabled, replaces prolonged sound marks following alphanumeric characters w
 | --- | --- | --- |
 | `1ー－2ー3` | `1ー－2ー3` (unchanged) | `1--2-3` |
 | `１ー－２ー３` | `１ー－２ー３` (unchanged) | `１－－２－３` |
+
+### `replaceProlongedMarksBetweenNonKanas`
+
+When enabled, converts hyphen-like characters (including prolonged sound marks) to hyphen-minuses when **both** the preceding and following characters are non-hiragana/non-katakana. Trailing prolonged sound marks after non-kana characters are also replaced.
+
+Width rule: fullwidth hyphen (U+FF0D) is used when both sides are fullwidth; ASCII hyphen-minus (U+002D) is used otherwise.
+
+| Input | Default Output | With `replaceProlongedMarksBetweenNonKanas` |
+| --- | --- | --- |
+| `漢ー字` | `漢ー字` (unchanged) | `漢－字` |
+| `1ー2` | `1ー2` (unchanged) | `1-2` |
+| `カー漢` | `カー漢` (unchanged) | `カー漢` (preceding is kana) |
+| `漢ーカ` | `漢ーカ` (unchanged) | `漢ーカ` (following is kana) |
+
+When combined with `replaceProlongedMarksFollowingAlnums`, the latter takes precedence for the width rule when the preceding character is alphanumeric.
 
 ### `skipAlreadyTransliteratedChars`
 
