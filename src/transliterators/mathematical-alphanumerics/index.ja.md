@@ -10,29 +10,9 @@ title: 数学用英数記号トランスリテレータ
 
 | 元のコードポイント | 元の文字名 | 元の文字 | 置換後のコードポイント | 置換後の文字名 | 置換後の文字 |
 | --- | --- | --- | --- | --- | --- |
-| U+2102 | DOUBLE-STRUCK CAPITAL C | ![size=24](/assets/img/genglyphsvg/u2102.svg) | U+0043 | LATIN CAPITAL LETTER C | ![size=24](/assets/img/genglyphsvg/u0043.svg) |
-| U+210A | SCRIPT SMALL G | ![size=24](/assets/img/genglyphsvg/u210a.svg) | U+0067 | LATIN SMALL LETTER G | ![size=24](/assets/img/genglyphsvg/u0067.svg) |
-| U+210B | SCRIPT CAPITAL H | ![size=24](/assets/img/genglyphsvg/u210b.svg) | U+0048 | LATIN CAPITAL LETTER H | ![size=24](/assets/img/genglyphsvg/u0048.svg) |
-| U+210C | BLACK-LETTER CAPITAL H | ![size=24](/assets/img/genglyphsvg/u210c.svg) | U+0048 | LATIN CAPITAL LETTER H | ![size=24](/assets/img/genglyphsvg/u0048.svg) |
-| U+210E | PLANCK CONSTANT | ![size=24](/assets/img/genglyphsvg/u210e.svg) | U+0068 | LATIN SMALL LETTER H | ![size=24](/assets/img/genglyphsvg/u0068.svg) |
-| U+2110 | SCRIPT CAPITAL I | ![size=24](/assets/img/genglyphsvg/u2110.svg) | U+0049 | LATIN CAPITAL LETTER I | ![size=24](/assets/img/genglyphsvg/u0049.svg) |
-| U+2111 | BLACK-LETTER CAPITAL I | ![size=24](/assets/img/genglyphsvg/u2111.svg) | U+0049 | LATIN CAPITAL LETTER I | ![size=24](/assets/img/genglyphsvg/u0049.svg) |
 | U+2113 | SCRIPT SMALL L | ![size=24](/assets/img/genglyphsvg/u2113.svg) | U+006C | LATIN SMALL LETTER L | ![size=24](/assets/img/genglyphsvg/u006c.svg) |
-| U+2115 | DOUBLE-STRUCK CAPITAL N | ![size=24](/assets/img/genglyphsvg/u2115.svg) | U+004E | LATIN CAPITAL LETTER N | ![size=24](/assets/img/genglyphsvg/u004e.svg) |
-| U+2119 | DOUBLE-STRUCK CAPITAL P | ![size=24](/assets/img/genglyphsvg/u2119.svg) | U+0050 | LATIN CAPITAL LETTER P | ![size=24](/assets/img/genglyphsvg/u0050.svg) |
-| U+211A | DOUBLE-STRUCK CAPITAL Q | ![size=24](/assets/img/genglyphsvg/u211a.svg) | U+0051 | LATIN CAPITAL LETTER Q | ![size=24](/assets/img/genglyphsvg/u0051.svg) |
-| U+211B | SCRIPT CAPITAL R | ![size=24](/assets/img/genglyphsvg/u211b.svg) | U+0052 | LATIN CAPITAL LETTER R | ![size=24](/assets/img/genglyphsvg/u0052.svg) |
-| U+211C | BLACK-LETTER CAPITAL R | ![size=24](/assets/img/genglyphsvg/u211c.svg) | U+0052 | LATIN CAPITAL LETTER R | ![size=24](/assets/img/genglyphsvg/u0052.svg) |
-| U+2124 | DOUBLE-STRUCK CAPITAL Z | ![size=24](/assets/img/genglyphsvg/u2124.svg) | U+005A | LATIN CAPITAL LETTER Z | ![size=24](/assets/img/genglyphsvg/u005a.svg) |
 | U+2126 | OHM SIGN | ![size=24](/assets/img/genglyphsvg/u2126.svg) | U+03A9 | GREEK CAPITAL LETTER OMEGA | ![size=24](/assets/img/genglyphsvg/u03a9.svg) |
 | U+212A | KELVIN SIGN | ![size=24](/assets/img/genglyphsvg/u212a.svg) | U+004B | LATIN CAPITAL LETTER K | ![size=24](/assets/img/genglyphsvg/u004b.svg) |
-| U+212C | SCRIPT CAPITAL B | ![size=24](/assets/img/genglyphsvg/u212c.svg) | U+0042 | LATIN CAPITAL LETTER B | ![size=24](/assets/img/genglyphsvg/u0042.svg) |
-| U+212D | BLACK-LETTER CAPITAL C | ![size=24](/assets/img/genglyphsvg/u212d.svg) | U+0043 | LATIN CAPITAL LETTER C | ![size=24](/assets/img/genglyphsvg/u0043.svg) |
-| U+212F | SCRIPT SMALL E | ![size=24](/assets/img/genglyphsvg/u212f.svg) | U+0065 | LATIN SMALL LETTER E | ![size=24](/assets/img/genglyphsvg/u0065.svg) |
-| U+2130 | SCRIPT CAPITAL E | ![size=24](/assets/img/genglyphsvg/u2130.svg) | U+0045 | LATIN CAPITAL LETTER E | ![size=24](/assets/img/genglyphsvg/u0045.svg) |
-| U+2131 | SCRIPT CAPITAL F | ![size=24](/assets/img/genglyphsvg/u2131.svg) | U+0046 | LATIN CAPITAL LETTER F | ![size=24](/assets/img/genglyphsvg/u0046.svg) |
-| U+2133 | SCRIPT CAPITAL M | ![size=24](/assets/img/genglyphsvg/u2133.svg) | U+004D | LATIN CAPITAL LETTER M | ![size=24](/assets/img/genglyphsvg/u004d.svg) |
-| U+2134 | SCRIPT SMALL O | ![size=24](/assets/img/genglyphsvg/u2134.svg) | U+006F | LATIN SMALL LETTER O | ![size=24](/assets/img/genglyphsvg/u006f.svg) |
 | U+213C | DOUBLE-STRUCK SMALL PI | ![size=24](/assets/img/genglyphsvg/u213c.svg) | U+03C0 | GREEK SMALL LETTER PI | ![size=24](/assets/img/genglyphsvg/u03c0.svg) |
 | U+213D | DOUBLE-STRUCK SMALL GAMMA | ![size=24](/assets/img/genglyphsvg/u213d.svg) | U+03B3 | GREEK SMALL LETTER GAMMA | ![size=24](/assets/img/genglyphsvg/u03b3.svg) |
 | U+213E | DOUBLE-STRUCK CAPITAL GAMMA | ![size=24](/assets/img/genglyphsvg/u213e.svg) | U+0393 | GREEK CAPITAL LETTER GAMMA | ![size=24](/assets/img/genglyphsvg/u0393.svg) |
@@ -227,16 +207,23 @@ title: 数学用英数記号トランスリテレータ
 | U+1D654 | MATHEMATICAL SANS-SERIF BOLD ITALIC CAPITAL Y | ![size=24](/assets/img/genglyphsvg/u1d654.svg) | U+0059 | LATIN CAPITAL LETTER Y | ![size=24](/assets/img/genglyphsvg/u0059.svg) |
 | U+1D655 | MATHEMATICAL SANS-SERIF BOLD ITALIC CAPITAL Z | ![size=24](/assets/img/genglyphsvg/u1d655.svg) | U+005A | LATIN CAPITAL LETTER Z | ![size=24](/assets/img/genglyphsvg/u005a.svg) |
 | U+1D49C | MATHEMATICAL SCRIPT CAPITAL A | ![size=24](/assets/img/genglyphsvg/u1d49c.svg) | U+0041 | LATIN CAPITAL LETTER A | ![size=24](/assets/img/genglyphsvg/u0041.svg) |
+| U+212C | SCRIPT CAPITAL B | ![size=24](/assets/img/genglyphsvg/u212c.svg) | U+0042 | LATIN CAPITAL LETTER B | ![size=24](/assets/img/genglyphsvg/u0042.svg) |
 | U+1D49E | MATHEMATICAL SCRIPT CAPITAL C | ![size=24](/assets/img/genglyphsvg/u1d49e.svg) | U+0043 | LATIN CAPITAL LETTER C | ![size=24](/assets/img/genglyphsvg/u0043.svg) |
 | U+1D49F | MATHEMATICAL SCRIPT CAPITAL D | ![size=24](/assets/img/genglyphsvg/u1d49f.svg) | U+0044 | LATIN CAPITAL LETTER D | ![size=24](/assets/img/genglyphsvg/u0044.svg) |
+| U+2130 | SCRIPT CAPITAL E | ![size=24](/assets/img/genglyphsvg/u2130.svg) | U+0045 | LATIN CAPITAL LETTER E | ![size=24](/assets/img/genglyphsvg/u0045.svg) |
+| U+2131 | SCRIPT CAPITAL F | ![size=24](/assets/img/genglyphsvg/u2131.svg) | U+0046 | LATIN CAPITAL LETTER F | ![size=24](/assets/img/genglyphsvg/u0046.svg) |
 | U+1D4A2 | MATHEMATICAL SCRIPT CAPITAL G | ![size=24](/assets/img/genglyphsvg/u1d4a2.svg) | U+0047 | LATIN CAPITAL LETTER G | ![size=24](/assets/img/genglyphsvg/u0047.svg) |
+| U+210B | SCRIPT CAPITAL H | ![size=24](/assets/img/genglyphsvg/u210b.svg) | U+0048 | LATIN CAPITAL LETTER H | ![size=24](/assets/img/genglyphsvg/u0048.svg) |
+| U+2110 | SCRIPT CAPITAL I | ![size=24](/assets/img/genglyphsvg/u2110.svg) | U+0049 | LATIN CAPITAL LETTER I | ![size=24](/assets/img/genglyphsvg/u0049.svg) |
 | U+1D4A5 | MATHEMATICAL SCRIPT CAPITAL J | ![size=24](/assets/img/genglyphsvg/u1d4a5.svg) | U+004A | LATIN CAPITAL LETTER J | ![size=24](/assets/img/genglyphsvg/u004a.svg) |
 | U+1D4A6 | MATHEMATICAL SCRIPT CAPITAL K | ![size=24](/assets/img/genglyphsvg/u1d4a6.svg) | U+004B | LATIN CAPITAL LETTER K | ![size=24](/assets/img/genglyphsvg/u004b.svg) |
 | U+2112 | SCRIPT CAPITAL L | ![size=24](/assets/img/genglyphsvg/u2112.svg) | U+004C | LATIN CAPITAL LETTER L | ![size=24](/assets/img/genglyphsvg/u004c.svg) |
+| U+2133 | SCRIPT CAPITAL M | ![size=24](/assets/img/genglyphsvg/u2133.svg) | U+004D | LATIN CAPITAL LETTER M | ![size=24](/assets/img/genglyphsvg/u004d.svg) |
 | U+1D4A9 | MATHEMATICAL SCRIPT CAPITAL N | ![size=24](/assets/img/genglyphsvg/u1d4a9.svg) | U+004E | LATIN CAPITAL LETTER N | ![size=24](/assets/img/genglyphsvg/u004e.svg) |
 | U+1D4AA | MATHEMATICAL SCRIPT CAPITAL O | ![size=24](/assets/img/genglyphsvg/u1d4aa.svg) | U+004F | LATIN CAPITAL LETTER O | ![size=24](/assets/img/genglyphsvg/u004f.svg) |
 | U+1D4AB | MATHEMATICAL SCRIPT CAPITAL P | ![size=24](/assets/img/genglyphsvg/u1d4ab.svg) | U+0050 | LATIN CAPITAL LETTER P | ![size=24](/assets/img/genglyphsvg/u0050.svg) |
 | U+1D4AC | MATHEMATICAL SCRIPT CAPITAL Q | ![size=24](/assets/img/genglyphsvg/u1d4ac.svg) | U+0051 | LATIN CAPITAL LETTER Q | ![size=24](/assets/img/genglyphsvg/u0051.svg) |
+| U+211B | SCRIPT CAPITAL R | ![size=24](/assets/img/genglyphsvg/u211b.svg) | U+0052 | LATIN CAPITAL LETTER R | ![size=24](/assets/img/genglyphsvg/u0052.svg) |
 | U+1D4AE | MATHEMATICAL SCRIPT CAPITAL S | ![size=24](/assets/img/genglyphsvg/u1d4ae.svg) | U+0053 | LATIN CAPITAL LETTER S | ![size=24](/assets/img/genglyphsvg/u0053.svg) |
 | U+1D4AF | MATHEMATICAL SCRIPT CAPITAL T | ![size=24](/assets/img/genglyphsvg/u1d4af.svg) | U+0054 | LATIN CAPITAL LETTER T | ![size=24](/assets/img/genglyphsvg/u0054.svg) |
 | U+1D4B0 | MATHEMATICAL SCRIPT CAPITAL U | ![size=24](/assets/img/genglyphsvg/u1d4b0.svg) | U+0055 | LATIN CAPITAL LETTER U | ![size=24](/assets/img/genglyphsvg/u0055.svg) |
@@ -273,10 +260,13 @@ title: 数学用英数記号トランスリテレータ
 | U+1D4E9 | MATHEMATICAL BOLD SCRIPT CAPITAL Z | ![size=24](/assets/img/genglyphsvg/u1d4e9.svg) | U+005A | LATIN CAPITAL LETTER Z | ![size=24](/assets/img/genglyphsvg/u005a.svg) |
 | U+1D504 | MATHEMATICAL FRAKTUR CAPITAL A | ![size=24](/assets/img/genglyphsvg/u1d504.svg) | U+0041 | LATIN CAPITAL LETTER A | ![size=24](/assets/img/genglyphsvg/u0041.svg) |
 | U+1D505 | MATHEMATICAL FRAKTUR CAPITAL B | ![size=24](/assets/img/genglyphsvg/u1d505.svg) | U+0042 | LATIN CAPITAL LETTER B | ![size=24](/assets/img/genglyphsvg/u0042.svg) |
+| U+212D | BLACK-LETTER CAPITAL C | ![size=24](/assets/img/genglyphsvg/u212d.svg) | U+0043 | LATIN CAPITAL LETTER C | ![size=24](/assets/img/genglyphsvg/u0043.svg) |
 | U+1D507 | MATHEMATICAL FRAKTUR CAPITAL D | ![size=24](/assets/img/genglyphsvg/u1d507.svg) | U+0044 | LATIN CAPITAL LETTER D | ![size=24](/assets/img/genglyphsvg/u0044.svg) |
 | U+1D508 | MATHEMATICAL FRAKTUR CAPITAL E | ![size=24](/assets/img/genglyphsvg/u1d508.svg) | U+0045 | LATIN CAPITAL LETTER E | ![size=24](/assets/img/genglyphsvg/u0045.svg) |
 | U+1D509 | MATHEMATICAL FRAKTUR CAPITAL F | ![size=24](/assets/img/genglyphsvg/u1d509.svg) | U+0046 | LATIN CAPITAL LETTER F | ![size=24](/assets/img/genglyphsvg/u0046.svg) |
 | U+1D50A | MATHEMATICAL FRAKTUR CAPITAL G | ![size=24](/assets/img/genglyphsvg/u1d50a.svg) | U+0047 | LATIN CAPITAL LETTER G | ![size=24](/assets/img/genglyphsvg/u0047.svg) |
+| U+210C | BLACK-LETTER CAPITAL H | ![size=24](/assets/img/genglyphsvg/u210c.svg) | U+0048 | LATIN CAPITAL LETTER H | ![size=24](/assets/img/genglyphsvg/u0048.svg) |
+| U+2111 | BLACK-LETTER CAPITAL I | ![size=24](/assets/img/genglyphsvg/u2111.svg) | U+0049 | LATIN CAPITAL LETTER I | ![size=24](/assets/img/genglyphsvg/u0049.svg) |
 | U+1D50D | MATHEMATICAL FRAKTUR CAPITAL J | ![size=24](/assets/img/genglyphsvg/u1d50d.svg) | U+004A | LATIN CAPITAL LETTER J | ![size=24](/assets/img/genglyphsvg/u004a.svg) |
 | U+1D50E | MATHEMATICAL FRAKTUR CAPITAL K | ![size=24](/assets/img/genglyphsvg/u1d50e.svg) | U+004B | LATIN CAPITAL LETTER K | ![size=24](/assets/img/genglyphsvg/u004b.svg) |
 | U+1D50F | MATHEMATICAL FRAKTUR CAPITAL L | ![size=24](/assets/img/genglyphsvg/u1d50f.svg) | U+004C | LATIN CAPITAL LETTER L | ![size=24](/assets/img/genglyphsvg/u004c.svg) |
@@ -285,6 +275,7 @@ title: 数学用英数記号トランスリテレータ
 | U+1D512 | MATHEMATICAL FRAKTUR CAPITAL O | ![size=24](/assets/img/genglyphsvg/u1d512.svg) | U+004F | LATIN CAPITAL LETTER O | ![size=24](/assets/img/genglyphsvg/u004f.svg) |
 | U+1D513 | MATHEMATICAL FRAKTUR CAPITAL P | ![size=24](/assets/img/genglyphsvg/u1d513.svg) | U+0050 | LATIN CAPITAL LETTER P | ![size=24](/assets/img/genglyphsvg/u0050.svg) |
 | U+1D514 | MATHEMATICAL FRAKTUR CAPITAL Q | ![size=24](/assets/img/genglyphsvg/u1d514.svg) | U+0051 | LATIN CAPITAL LETTER Q | ![size=24](/assets/img/genglyphsvg/u0051.svg) |
+| U+211C | BLACK-LETTER CAPITAL R | ![size=24](/assets/img/genglyphsvg/u211c.svg) | U+0052 | LATIN CAPITAL LETTER R | ![size=24](/assets/img/genglyphsvg/u0052.svg) |
 | U+1D516 | MATHEMATICAL FRAKTUR CAPITAL S | ![size=24](/assets/img/genglyphsvg/u1d516.svg) | U+0053 | LATIN CAPITAL LETTER S | ![size=24](/assets/img/genglyphsvg/u0053.svg) |
 | U+1D517 | MATHEMATICAL FRAKTUR CAPITAL T | ![size=24](/assets/img/genglyphsvg/u1d517.svg) | U+0054 | LATIN CAPITAL LETTER T | ![size=24](/assets/img/genglyphsvg/u0054.svg) |
 | U+1D518 | MATHEMATICAL FRAKTUR CAPITAL U | ![size=24](/assets/img/genglyphsvg/u1d518.svg) | U+0055 | LATIN CAPITAL LETTER U | ![size=24](/assets/img/genglyphsvg/u0055.svg) |
@@ -347,6 +338,7 @@ title: 数学用英数記号トランスリテレータ
 | U+1D689 | MATHEMATICAL MONOSPACE CAPITAL Z | ![size=24](/assets/img/genglyphsvg/u1d689.svg) | U+005A | LATIN CAPITAL LETTER Z | ![size=24](/assets/img/genglyphsvg/u005a.svg) |
 | U+1D538 | MATHEMATICAL DOUBLE-STRUCK CAPITAL A | ![size=24](/assets/img/genglyphsvg/u1d538.svg) | U+0041 | LATIN CAPITAL LETTER A | ![size=24](/assets/img/genglyphsvg/u0041.svg) |
 | U+1D539 | MATHEMATICAL DOUBLE-STRUCK CAPITAL B | ![size=24](/assets/img/genglyphsvg/u1d539.svg) | U+0042 | LATIN CAPITAL LETTER B | ![size=24](/assets/img/genglyphsvg/u0042.svg) |
+| U+2102 | DOUBLE-STRUCK CAPITAL C | ![size=24](/assets/img/genglyphsvg/u2102.svg) | U+0043 | LATIN CAPITAL LETTER C | ![size=24](/assets/img/genglyphsvg/u0043.svg) |
 | U+1D53B | MATHEMATICAL DOUBLE-STRUCK CAPITAL D | ![size=24](/assets/img/genglyphsvg/u1d53b.svg) | U+0044 | LATIN CAPITAL LETTER D | ![size=24](/assets/img/genglyphsvg/u0044.svg) |
 | U+1D53C | MATHEMATICAL DOUBLE-STRUCK CAPITAL E | ![size=24](/assets/img/genglyphsvg/u1d53c.svg) | U+0045 | LATIN CAPITAL LETTER E | ![size=24](/assets/img/genglyphsvg/u0045.svg) |
 | U+1D53D | MATHEMATICAL DOUBLE-STRUCK CAPITAL F | ![size=24](/assets/img/genglyphsvg/u1d53d.svg) | U+0046 | LATIN CAPITAL LETTER F | ![size=24](/assets/img/genglyphsvg/u0046.svg) |
@@ -357,7 +349,10 @@ title: 数学用英数記号トランスリテレータ
 | U+1D542 | MATHEMATICAL DOUBLE-STRUCK CAPITAL K | ![size=24](/assets/img/genglyphsvg/u1d542.svg) | U+004B | LATIN CAPITAL LETTER K | ![size=24](/assets/img/genglyphsvg/u004b.svg) |
 | U+1D543 | MATHEMATICAL DOUBLE-STRUCK CAPITAL L | ![size=24](/assets/img/genglyphsvg/u1d543.svg) | U+004C | LATIN CAPITAL LETTER L | ![size=24](/assets/img/genglyphsvg/u004c.svg) |
 | U+1D544 | MATHEMATICAL DOUBLE-STRUCK CAPITAL M | ![size=24](/assets/img/genglyphsvg/u1d544.svg) | U+004D | LATIN CAPITAL LETTER M | ![size=24](/assets/img/genglyphsvg/u004d.svg) |
+| U+2115 | DOUBLE-STRUCK CAPITAL N | ![size=24](/assets/img/genglyphsvg/u2115.svg) | U+004E | LATIN CAPITAL LETTER N | ![size=24](/assets/img/genglyphsvg/u004e.svg) |
 | U+1D546 | MATHEMATICAL DOUBLE-STRUCK CAPITAL O | ![size=24](/assets/img/genglyphsvg/u1d546.svg) | U+004F | LATIN CAPITAL LETTER O | ![size=24](/assets/img/genglyphsvg/u004f.svg) |
+| U+2119 | DOUBLE-STRUCK CAPITAL P | ![size=24](/assets/img/genglyphsvg/u2119.svg) | U+0050 | LATIN CAPITAL LETTER P | ![size=24](/assets/img/genglyphsvg/u0050.svg) |
+| U+211A | DOUBLE-STRUCK CAPITAL Q | ![size=24](/assets/img/genglyphsvg/u211a.svg) | U+0051 | LATIN CAPITAL LETTER Q | ![size=24](/assets/img/genglyphsvg/u0051.svg) |
 | U+211D | DOUBLE-STRUCK CAPITAL R | ![size=24](/assets/img/genglyphsvg/u211d.svg) | U+0052 | LATIN CAPITAL LETTER R | ![size=24](/assets/img/genglyphsvg/u0052.svg) |
 | U+1D54A | MATHEMATICAL DOUBLE-STRUCK CAPITAL S | ![size=24](/assets/img/genglyphsvg/u1d54a.svg) | U+0053 | LATIN CAPITAL LETTER S | ![size=24](/assets/img/genglyphsvg/u0053.svg) |
 | U+1D54B | MATHEMATICAL DOUBLE-STRUCK CAPITAL T | ![size=24](/assets/img/genglyphsvg/u1d54b.svg) | U+0054 | LATIN CAPITAL LETTER T | ![size=24](/assets/img/genglyphsvg/u0054.svg) |
@@ -366,6 +361,7 @@ title: 数学用英数記号トランスリテレータ
 | U+1D54E | MATHEMATICAL DOUBLE-STRUCK CAPITAL W | ![size=24](/assets/img/genglyphsvg/u1d54e.svg) | U+0057 | LATIN CAPITAL LETTER W | ![size=24](/assets/img/genglyphsvg/u0057.svg) |
 | U+1D54F | MATHEMATICAL DOUBLE-STRUCK CAPITAL X | ![size=24](/assets/img/genglyphsvg/u1d54f.svg) | U+0058 | LATIN CAPITAL LETTER X | ![size=24](/assets/img/genglyphsvg/u0058.svg) |
 | U+1D550 | MATHEMATICAL DOUBLE-STRUCK CAPITAL Y | ![size=24](/assets/img/genglyphsvg/u1d550.svg) | U+0059 | LATIN CAPITAL LETTER Y | ![size=24](/assets/img/genglyphsvg/u0059.svg) |
+| U+2124 | DOUBLE-STRUCK CAPITAL Z | ![size=24](/assets/img/genglyphsvg/u2124.svg) | U+005A | LATIN CAPITAL LETTER Z | ![size=24](/assets/img/genglyphsvg/u005a.svg) |
 | U+1D41A | MATHEMATICAL BOLD SMALL A | ![size=24](/assets/img/genglyphsvg/u1d41a.svg) | U+0061 | LATIN SMALL LETTER A | ![size=24](/assets/img/genglyphsvg/u0061.svg) |
 | U+1D41B | MATHEMATICAL BOLD SMALL B | ![size=24](/assets/img/genglyphsvg/u1d41b.svg) | U+0062 | LATIN SMALL LETTER B | ![size=24](/assets/img/genglyphsvg/u0062.svg) |
 | U+1D41C | MATHEMATICAL BOLD SMALL C | ![size=24](/assets/img/genglyphsvg/u1d41c.svg) | U+0063 | LATIN SMALL LETTER C | ![size=24](/assets/img/genglyphsvg/u0063.svg) |
@@ -399,6 +395,7 @@ title: 数学用英数記号トランスリテレータ
 | U+1D452 | MATHEMATICAL ITALIC SMALL E | ![size=24](/assets/img/genglyphsvg/u1d452.svg) | U+0065 | LATIN SMALL LETTER E | ![size=24](/assets/img/genglyphsvg/u0065.svg) |
 | U+1D453 | MATHEMATICAL ITALIC SMALL F | ![size=24](/assets/img/genglyphsvg/u1d453.svg) | U+0066 | LATIN SMALL LETTER F | ![size=24](/assets/img/genglyphsvg/u0066.svg) |
 | U+1D454 | MATHEMATICAL ITALIC SMALL G | ![size=24](/assets/img/genglyphsvg/u1d454.svg) | U+0067 | LATIN SMALL LETTER G | ![size=24](/assets/img/genglyphsvg/u0067.svg) |
+| U+210E | PLANCK CONSTANT | ![size=24](/assets/img/genglyphsvg/u210e.svg) | U+0068 | LATIN SMALL LETTER H | ![size=24](/assets/img/genglyphsvg/u0068.svg) |
 | U+1D456 | MATHEMATICAL ITALIC SMALL I | ![size=24](/assets/img/genglyphsvg/u1d456.svg) | U+0069 | LATIN SMALL LETTER I | ![size=24](/assets/img/genglyphsvg/u0069.svg) |
 | U+1D457 | MATHEMATICAL ITALIC SMALL J | ![size=24](/assets/img/genglyphsvg/u1d457.svg) | U+006A | LATIN SMALL LETTER J | ![size=24](/assets/img/genglyphsvg/u006a.svg) |
 | U+1D458 | MATHEMATICAL ITALIC SMALL K | ![size=24](/assets/img/genglyphsvg/u1d458.svg) | U+006B | LATIN SMALL LETTER K | ![size=24](/assets/img/genglyphsvg/u006b.svg) |
@@ -551,7 +548,9 @@ title: 数学用英数記号トランスリテレータ
 | U+1D4B7 | MATHEMATICAL SCRIPT SMALL B | ![size=24](/assets/img/genglyphsvg/u1d4b7.svg) | U+0062 | LATIN SMALL LETTER B | ![size=24](/assets/img/genglyphsvg/u0062.svg) |
 | U+1D4B8 | MATHEMATICAL SCRIPT SMALL C | ![size=24](/assets/img/genglyphsvg/u1d4b8.svg) | U+0063 | LATIN SMALL LETTER C | ![size=24](/assets/img/genglyphsvg/u0063.svg) |
 | U+1D4B9 | MATHEMATICAL SCRIPT SMALL D | ![size=24](/assets/img/genglyphsvg/u1d4b9.svg) | U+0064 | LATIN SMALL LETTER D | ![size=24](/assets/img/genglyphsvg/u0064.svg) |
+| U+212F | SCRIPT SMALL E | ![size=24](/assets/img/genglyphsvg/u212f.svg) | U+0065 | LATIN SMALL LETTER E | ![size=24](/assets/img/genglyphsvg/u0065.svg) |
 | U+1D4BB | MATHEMATICAL SCRIPT SMALL F | ![size=24](/assets/img/genglyphsvg/u1d4bb.svg) | U+0066 | LATIN SMALL LETTER F | ![size=24](/assets/img/genglyphsvg/u0066.svg) |
+| U+210A | SCRIPT SMALL G | ![size=24](/assets/img/genglyphsvg/u210a.svg) | U+0067 | LATIN SMALL LETTER G | ![size=24](/assets/img/genglyphsvg/u0067.svg) |
 | U+1D4BD | MATHEMATICAL SCRIPT SMALL H | ![size=24](/assets/img/genglyphsvg/u1d4bd.svg) | U+0068 | LATIN SMALL LETTER H | ![size=24](/assets/img/genglyphsvg/u0068.svg) |
 | U+1D4BE | MATHEMATICAL SCRIPT SMALL I | ![size=24](/assets/img/genglyphsvg/u1d4be.svg) | U+0069 | LATIN SMALL LETTER I | ![size=24](/assets/img/genglyphsvg/u0069.svg) |
 | U+1D4BF | MATHEMATICAL SCRIPT SMALL J | ![size=24](/assets/img/genglyphsvg/u1d4bf.svg) | U+006A | LATIN SMALL LETTER J | ![size=24](/assets/img/genglyphsvg/u006a.svg) |
@@ -559,6 +558,7 @@ title: 数学用英数記号トランスリテレータ
 | U+1D4C1 | MATHEMATICAL SCRIPT SMALL L | ![size=24](/assets/img/genglyphsvg/u1d4c1.svg) | U+006C | LATIN SMALL LETTER L | ![size=24](/assets/img/genglyphsvg/u006c.svg) |
 | U+1D4C2 | MATHEMATICAL SCRIPT SMALL M | ![size=24](/assets/img/genglyphsvg/u1d4c2.svg) | U+006D | LATIN SMALL LETTER M | ![size=24](/assets/img/genglyphsvg/u006d.svg) |
 | U+1D4C3 | MATHEMATICAL SCRIPT SMALL N | ![size=24](/assets/img/genglyphsvg/u1d4c3.svg) | U+006E | LATIN SMALL LETTER N | ![size=24](/assets/img/genglyphsvg/u006e.svg) |
+| U+2134 | SCRIPT SMALL O | ![size=24](/assets/img/genglyphsvg/u2134.svg) | U+006F | LATIN SMALL LETTER O | ![size=24](/assets/img/genglyphsvg/u006f.svg) |
 | U+1D4C5 | MATHEMATICAL SCRIPT SMALL P | ![size=24](/assets/img/genglyphsvg/u1d4c5.svg) | U+0070 | LATIN SMALL LETTER P | ![size=24](/assets/img/genglyphsvg/u0070.svg) |
 | U+1D4C6 | MATHEMATICAL SCRIPT SMALL Q | ![size=24](/assets/img/genglyphsvg/u1d4c6.svg) | U+0071 | LATIN SMALL LETTER Q | ![size=24](/assets/img/genglyphsvg/u0071.svg) |
 | U+1D4C7 | MATHEMATICAL SCRIPT SMALL R | ![size=24](/assets/img/genglyphsvg/u1d4c7.svg) | U+0072 | LATIN SMALL LETTER R | ![size=24](/assets/img/genglyphsvg/u0072.svg) |
